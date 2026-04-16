@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Coding 白皮书 | 小白入门版</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="章节目录">
+        <a class="brand" href="#welcome" aria-label="返回首页">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" role="img">
+              <path d="M12 2.25 20.25 6v6c0 5.25-3.55 8.72-8.25 9.75C7.3 20.72 3.75 17.25 3.75 12V6L12 2.25Z" />
+              <path d="M8.5 12.2 11 14.7l4.8-5.3" />
+            </svg>
+          </span>
+          <span>
+            <strong>AI Coding</strong>
+            <small>小白白皮书</small>
+          </span>
+        </a>
+
+        <nav class="nav-list" id="navList"></nav>
+      </aside>
+
+      <header class="mobile-topbar">
+        <a class="brand compact" href="#welcome" aria-label="返回首页">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" role="img">
+              <path d="M12 2.25 20.25 6v6c0 5.25-3.55 8.72-8.25 9.75C7.3 20.72 3.75 17.25 3.75 12V6L12 2.25Z" />
+              <path d="M8.5 12.2 11 14.7l4.8-5.3" />
+            </svg>
+          </span>
+          <strong>AI Coding 白皮书</strong>
+        </a>
+        <button class="icon-button" id="menuButton" type="button" aria-label="打开目录" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </header>
+
+      <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+        <div class="drawer-panel">
+          <div class="drawer-head">
+            <strong>章节目录</strong>
+            <button class="icon-button" id="closeDrawer" type="button" aria-label="关闭目录">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m6 6 12 12M18 6 6 18" />
+              </svg>
+            </button>
+          </div>
+          <nav class="nav-list drawer-nav" id="drawerNavList"></nav>
+        </div>
+      </div>
+
+      <main class="main-content">
+        <section class="hero section-band" id="welcome">
+          <div class="hero-copy">
+            <p class="eyebrow">从零开始，把 AI 变成你的编程搭子</p>
+            <h1>面向小白的 AI Coding 白皮书</h1>
+            <p class="hero-text">
+              给没有系统编程经验、想用 AI 做网页、脚本、自动化和小工具的人，一条更清晰、更少踩坑的入门路线。
+            </p>
+            <div class="hero-actions">
+              <a class="primary-button" href="#chapters">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+                查看章节内容
+              </a>
+              <a class="secondary-button" href="#audience">适合谁看</a>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-label="AI Coding 学习路线示意图">
+            <div class="workflow-card active">
+              <span class="visual-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 5.5h16v13H4z" />
+                  <path d="m8 10 2 2-2 2M13 14h3" />
+                </svg>
+              </span>
+              <span>安装工具</span>
+            </div>
+            <div class="workflow-line"></div>
+            <div class="workflow-card">
+              <span class="visual-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 3 4.5 7.25v9.5L12 21l7.5-4.25v-9.5L12 3Z" />
+                  <path d="M8.5 12h7M12 8.5v7" />
+                </svg>
+              </span>
+              <span>描述需求</span>
+            </div>
+            <div class="workflow-line"></div>
+            <div class="workflow-card">
+              <span class="visual-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 5h14v14H5z" />
+                  <path d="m8 12 2.5 2.5L16 9" />
+                </svg>
+              </span>
+              <span>运行验证</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="audience section-band" id="audience">
+          <div class="section-heading">
+            <p class="eyebrow">目标用户</p>
+            <h2>这份白皮书为谁准备</h2>
+          </div>
+          <div class="audience-grid">
+            <article>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 19V5h16v14H4Z" />
+                <path d="M8 9h8M8 13h5" />
+              </svg>
+              <h3>零基础学习者</h3>
+              <p>不知道从哪装起、命令行怎么用、AI 生成的代码怎么跑起来的人。</p>
+            </article>
+            <article>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 20h10M9 20l1-4h4l1 4M5 4h14v12H5z" />
+                <path d="M9 9h6M9 12h4" />
+              </svg>
+              <h3>产品和运营</h3>
+              <p>想快速做原型、页面、数据处理工具，把想法先做出来再迭代的人。</p>
+            </article>
+            <article>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3v18M5 8h14M6.5 8l-2 5h5l-2-5ZM17.5 8l-2 5h5l-2-5Z" />
+              </svg>
+              <h3>转型中的开发者</h3>
+              <p>已有一点技术基础，但想建立 AI 协作习惯和更稳定工作流的人。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="chapters section-band" id="chapters">
+          <div class="section-heading">
+            <p class="eyebrow">内容框架</p>
+            <h2>章节内容</h2>
+            <p>下面按 9 个章节展开第一版白皮书内容，每章都包含学习目标、核心知识、行动清单和本章产出，方便小白按顺序学习和实践。</p>
+          </div>
+          <div class="chapter-grid" id="chapterGrid"></div>
+        </section>
+
+        <section class="next-step section-band">
+          <div>
+            <p class="eyebrow">下一步</p>
+            <h2>继续打磨成可发布白皮书</h2>
+            <p>
+              后续可以继续补充工具截图位、下载版检查清单、案例项目代码、常见问题和章节内跳转，让它从网页大纲升级成完整可读、可执行的入门手册。
+            </p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
