@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>调试篇：报错了怎么办 | AI Coding 白皮书</title>
+    <title>报错别慌：出问题时怎么排查 | AI Coding 白皮书</title>
     <link rel="stylesheet" href="../styles.css" />
   </head>
   <body data-page="debugging" data-depth="1">
@@ -27,24 +27,45 @@
       </div>
       <main class="main-content">
         <section class="doc-hero section-band">
-          <p class="eyebrow">第七章</p>
-          <h1>调试篇：报错了怎么办</h1>
-          <p class="doc-lead">这一章后续会讲终端报错、浏览器控制台、截图说明和如何把关键错误信息交给 AI 排查。</p>
+          <p class="eyebrow">第八章</p>
+          <h1>报错别慌：出问题时怎么排查</h1>
+          <p class="doc-lead">这一章会把“看到报错就慌”改成“先分类、再观察、再提问”的排错流程，让用户知道每一步应该先做什么。</p>
         </section>
-        <section class="doc-content section-band">
-          <article class="doc-card">
-            <p class="mini-label">当前状态</p>
-            <h2>内容占位中</h2>
-            <p>调试篇已拆分完成，后续很适合补充典型报错案例和排查流程图。</p>
+        <section class="chapter-article section-band">
+          <article class="article-block article-block-wide">
+            <p class="mini-label">本章定位</p>
+            <h2>报错不是失败，而是定位问题的线索</h2>
+            <p>这一章会重点建立排错流程，而不是罗列全部错误类型。对小白来说，最重要的是知道下一步该看哪里。</p>
           </article>
-          <article class="doc-card">
-            <p class="mini-label">计划补充</p>
-            <ul class="placeholder-list">
-              <li>终端报错和浏览器控制台的区别</li>
-              <li>如何截图和复制关键信息</li>
-              <li>最小复现与排错顺序</li>
-              <li>让 AI 更快定位问题的提问方式</li>
-            </ul>
+          <article class="article-block article-block-wide" id="error-types">
+            <p class="mini-label">1. 先分清报错类型</p>
+            <h2>终端报错、浏览器报错、页面表现异常，不是一回事</h2>
+            <p>这一节会先教用户按“出现位置”和“表现形式”分类，避免一上来就混在一起。</p>
+          </article>
+          <article class="article-block article-block-wide" id="collect-info">
+            <p class="mini-label">2. 先收集什么信息</p>
+            <h2>截图、原始报错、执行命令、当前目录，都是关键信息</h2>
+            <p>这里会给出一个固定收集模板，方便用户后面把问题高质量地交给 AI。</p>
+          </article>
+          <article class="article-block article-block-wide" id="reproduce">
+            <p class="mini-label">3. 怎么做最小复现</p>
+            <h2>先缩小范围，再问问题</h2>
+            <p>这一节会讲为什么“把问题缩到最小”能更快定位，以及怎样一步步排除干扰项。</p>
+          </article>
+          <article class="article-block article-block-wide" id="ask-ai">
+            <p class="mini-label">4. 怎么把错误交给 AI</p>
+            <h2>别只说“报错了”，要把上下文一起给出去</h2>
+            <p>这里会整理一种高质量提问模板，让 AI 更容易看懂你的真实情况。</p>
+          </article>
+          <article class="article-block article-block-wide" id="common-scenes">
+            <p class="mini-label">5. 高频报错场景</p>
+            <h2>后续会优先覆盖最常见的那几类问题</h2>
+            <p>例如端口被占用、依赖没装、命令位置不对、样式不生效、路径错误等，会作为典型案例单独展开。</p>
+          </article>
+          <article class="article-block article-block-wide" id="mindset">
+            <p class="mini-label">6. 排错心态</p>
+            <h2>你需要的不是“马上懂”，而是“先别乱”</h2>
+            <p>这一节会补充排错时的节奏感：不要同时改太多处，不要边猜边改，不要丢掉原始信息。</p>
           </article>
         </section>
       </main>

@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>命令篇：必须会的核心命令 | AI Coding 白皮书</title>
+    <title>先会这几个命令：够你跑项目就行 | AI Coding 白皮书</title>
     <link rel="stylesheet" href="../styles.css" />
   </head>
   <body data-page="commands" data-depth="1">
@@ -27,24 +27,45 @@
       </div>
       <main class="main-content">
         <section class="doc-hero section-band">
-          <p class="eyebrow">第四章</p>
-          <h1>命令篇：必须会的核心命令</h1>
-          <p class="doc-lead">这一章后续会整理目录命令、项目命令、Git 命令和最常见的运行场景。</p>
+          <p class="eyebrow">第五章</p>
+          <h1>先会这几个命令：够你跑项目就行</h1>
+          <p class="doc-lead">这一章会把新手最常见的命令按场景拆开：先学怎么在终端里移动，再学怎么运行项目，最后学怎么保存代码版本。</p>
         </section>
-        <section class="doc-content section-band">
-          <article class="doc-card">
-            <p class="mini-label">当前状态</p>
-            <h2>内容占位中</h2>
-            <p>命令篇已经独立成页，接下来我们可以在这里一步步补齐命令解释和示例。</p>
+        <section class="chapter-article section-band">
+          <article class="article-block article-block-wide">
+            <p class="mini-label">本章定位</p>
+            <h2>命令不用全背，会用常见 20% 就已经很够用</h2>
+            <p>这一章不会把命令堆成字典，而是按“你什么时候会用到”来组织内容，尽量降低小白第一次接触命令行时的恐惧感。</p>
           </article>
-          <article class="doc-card">
-            <p class="mini-label">计划补充</p>
-            <ul class="placeholder-list">
-              <li>cd、ls、pwd 等目录命令</li>
-              <li>npm install、npm run dev、npm run build</li>
-              <li>git clone、git status、git add、git commit</li>
-              <li>常见报错与命令运行位置说明</li>
-            </ul>
+          <article class="article-block article-block-wide" id="terminal-basics">
+            <p class="mini-label">1. 终端操作基础</p>
+            <h2>看懂提示符、输入命令、回车执行</h2>
+            <p>这里会先讲命令是什么、命令在哪执行、为什么同一条命令在不同目录下结果不同。</p>
+          </article>
+          <article class="article-block article-block-wide" id="files-nav">
+            <p class="mini-label">2. 文件与目录命令</p>
+            <h2>先学会在项目里“找到位置”</h2>
+            <p>这一节会重点展开 `pwd`、`ls`、`cd`、`mkdir`、`touch` 这些基础命令，并配上“执行前后发生了什么”的手把手说明。</p>
+          </article>
+          <article class="article-block article-block-wide" id="project-commands">
+            <p class="mini-label">3. 项目运行命令</p>
+            <h2>从安装依赖到启动项目，最常见就是这几条</h2>
+            <p>这里会写 `npm install`、`npm run dev`、`npm run build` 等命令的用途，以及为什么有些命令必须在项目根目录执行。</p>
+          </article>
+          <article class="article-block article-block-wide" id="git-basics">
+            <p class="mini-label">4. Git 基础命令</p>
+            <h2>把“保存版本”这件事养成习惯</h2>
+            <p>这一节会把 `git status`、`git add`、`git commit`、`git push` 按真实工作流串起来，而不是孤立解释。</p>
+          </article>
+          <article class="article-block article-block-wide" id="errors">
+            <p class="mini-label">5. 命令报错怎么看</p>
+            <h2>看不懂报错没关系，先学会找重点</h2>
+            <p>这一节会教用户先看命令名、目录位置、报错关键词，再决定要不要问 AI，避免“见到英文就全贴过去”。</p>
+          </article>
+          <article class="article-block article-block-wide" id="cheatsheet">
+            <p class="mini-label">6. 常用速查表</p>
+            <h2>最后做成一张能随时翻的命令清单</h2>
+            <p>这一节会整理成“场景 -> 命令 -> 作用”的速查表，方便用户以后回看，而不是每次重新搜。</p>
           </article>
         </section>
       </main>

@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>快速开始：30 分钟做出第一个页面 | AI Coding 白皮书</title>
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body data-page="quickstart" data-depth="1">
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="章节目录">
+        <a class="brand" data-brand-link aria-label="返回欢迎页">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" role="img">
+              <path d="M12 2.25 20.25 6v6c0 5.25-3.55 8.72-8.25 9.75C7.3 20.72 3.75 17.25 3.75 12V6L12 2.25Z" />
+              <path d="M8.5 12.2 11 14.7l4.8-5.3" />
+            </svg>
+          </span>
+          <span><strong data-site-title></strong><small data-site-subtitle></small></span>
+        </a>
+        <nav class="nav-list" id="navList"></nav>
+      </aside>
+
+      <header class="mobile-topbar">
+        <a class="brand compact" data-brand-link aria-label="返回欢迎页">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" role="img">
+              <path d="M12 2.25 20.25 6v6c0 5.25-3.55 8.72-8.25 9.75C7.3 20.72 3.75 17.25 3.75 12V6L12 2.25Z" />
+              <path d="M8.5 12.2 11 14.7l4.8-5.3" />
+            </svg>
+          </span>
+          <strong data-site-title></strong>
+        </a>
+        <button class="icon-button" id="menuButton" type="button" aria-label="打开目录" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </header>
+
+      <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+        <div class="drawer-panel">
+          <div class="drawer-head">
+            <strong>章节目录</strong>
+            <button class="icon-button" id="closeDrawer" type="button" aria-label="关闭目录">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m6 6 12 12M18 6 6 18" />
+              </svg>
+            </button>
+          </div>
+          <nav class="nav-list drawer-nav" id="drawerNavList"></nav>
+        </div>
+      </div>
+
+      <main class="main-content">
+        <section class="doc-hero section-band">
+          <p class="eyebrow">第一章</p>
+          <h1>快速开始：30 分钟做出第一个页面</h1>
+          <p class="doc-lead">
+            这一章不要求安装软件，不要求翻墙，也不要求先学编程工具。你只需要打开一个国内可访问的聊天 AI，让它生成一个单文件网页，马上体验 AI Coding 的第一点魅力。
+          </p>
+        </section>
+
+        <section class="chapter-article section-band">
+          <article class="article-block article-block-wide" id="goal">
+            <p class="mini-label">这一章的目标</p>
+            <h2>先用聊天 AI 做出一个能打开的小网页</h2>
+            <p>如果你是第一次接触 AI Coding，这一章最重要的不是“完全理解”，而是“马上看到效果”。</p>
+            <ul class="content-list">
+              <li>你会通过聊天，让 AI 生成一个简单网页。</li>
+              <li>你会拿到一份可以直接保存为 `index.html` 的完整代码。</li>
+              <li>你会体验一次“说需求 -> 生成网页 -> 继续修改”的最小闭环。</li>
+            </ul>
+            <div class="check-grid">
+              <div class="check-item">
+                <h3>推荐工具</h3>
+                <p>优先用豆包网页版；如果打不开，也可以用腾讯元宝或通义千问这类国内聊天 AI。</p>
+              </div>
+              <div class="check-item">
+                <h3>完成标准</h3>
+                <p>浏览器里真的打开了一个页面，并且你让 AI 又帮你改过至少两处内容。</p>
+              </div>
+            </div>
+            <div class="callout">
+              <p>这一章先不追求“像程序员一样开发”，只追求“普通人也能通过聊天做出一个网页”。</p>
+            </div>
+          </article>
+
+          <article class="article-block article-block-wide" id="prepare">
+            <p class="mini-label">开始前准备</p>
+            <h2>只需要浏览器和一个聊天 AI</h2>
+            <ul class="summary-list">
+              <li>打开浏览器。</li>
+              <li>进入一个国内可访问的 AI 聊天工具。</li>
+              <li>登录后打开一个新的聊天窗口。</li>
+            </ul>
+            <p>
+              推荐先试
+              <a class="text-link" href="https://www.doubao.com/" target="_blank" rel="noreferrer">豆包</a>
+              。如果你更习惯腾讯或阿里的产品，也可以试
+              <a class="text-link" href="https://yuanbao.tencent.com/" target="_blank" rel="noreferrer">腾讯元宝</a>
+              或
+              <a class="text-link" href="https://tongyi.aliyun.com/" target="_blank" rel="noreferrer">通义千问</a>
+              。
+            </p>
+            <div class="check-grid">
+              <div class="check-item">
+                <h3>为什么先用聊天工具</h3>
+                <p>因为门槛最低：不用安装开发环境，不用先理解项目结构，直接输入中文需求就能开始。</p>
+              </div>
+              <div class="check-item">
+                <h3>为什么不是专业编程工具</h3>
+                <p>专业工具更强，但也更容易卡在安装、配置和权限上。第一次体验应该先避开这些阻力。</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="article-block article-block-wide" id="prompt">
+            <p class="mini-label">第一步</p>
+            <h2>把这段话直接发给 AI</h2>
+            <p>第一次不要做复杂系统，先做一个单文件个人介绍页。它足够简单，也足够直观。</p>
+            <div class="callout">
+              <p>复制下面这段话，直接发给豆包、元宝或通义千问：</p>
+              <div class="prompt-box">请帮我生成一个最简单的个人介绍网页。
+
+要求：
+- 只用一个 HTML 文件完成
+- HTML、CSS 都写在同一个文件里
+- 页面里要有：标题、自我介绍、3 个标签、一个按钮
+- 风格简洁清爽，适配手机和电脑
+- 请直接输出完整代码，不要省略
+- 最后告诉我：我应该怎么把它保存成网页并打开查看</div>
+            </div>
+            <div class="callout warning">
+              <p>如果 AI 只给解释、不给完整代码，就追问：请不要只讲思路，请直接输出完整的 `index.html` 代码。</p>
+            </div>
+          </article>
+
+          <article class="article-block article-block-wide" id="run">
+            <p class="mini-label">第二步</p>
+            <h2>把 AI 给你的代码保存成网页</h2>
+            <p>这一步仍然不需要安装开发工具。你只要把 AI 生成的完整代码保存成一个 HTML 文件，然后用浏览器打开。</p>
+            <div class="steps-list">
+              <div class="step-item">
+                <span class="step-index">01</span>
+                <div>
+                  <h3>复制完整代码</h3>
+                  <p>从 `&lt;!doctype html&gt;` 或 `&lt;html&gt;` 开始，一直复制到最后的 `&lt;/html&gt;`。</p>
+                </div>
+              </div>
+              <div class="step-item">
+                <span class="step-index">02</span>
+                <div>
+                  <h3>保存为 `index.html`</h3>
+                  <p>可以用系统自带的记事本或文本编辑工具，新建文件、粘贴代码、保存为 `index.html`。</p>
+                </div>
+              </div>
+              <div class="step-item">
+                <span class="step-index">03</span>
+                <div>
+                  <h3>用浏览器打开</h3>
+                  <p>双击 `index.html`，或者把它拖到浏览器窗口里。看到页面，就算第一次成功。</p>
+                </div>
+              </div>
+            </div>
+            <div class="check-grid">
+              <div class="check-item">
+                <h3>看到什么算成功</h3>
+                <p>页面里能看到标题、介绍、标签和按钮。哪怕样式普通，也已经跑通了。</p>
+              </div>
+              <div class="check-item">
+                <h3>先不要做什么</h3>
+                <p>先不要做登录、数据库、支付、后台管理这些复杂功能。第一次只需要一个能打开的页面。</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="article-block article-block-wide" id="edit">
+            <p class="mini-label">第三步</p>
+            <h2>继续聊天，让 AI 帮你改成自己的版本</h2>
+            <p>真正的正反馈不只是“AI 生成了代码”，而是“我说一句，它能继续按我的想法改”。</p>
+            <div class="callout">
+              <p>你可以继续发这段话：</p>
+              <div class="prompt-box">请在刚才那个网页基础上继续修改：
+
+- 主标题改成“你好，我是 Leo”
+- 自我介绍改成更像个人主页
+- 整体颜色改成更温暖一点
+- 按钮文案改成“和我聊聊”
+
+请继续输出完整 HTML 代码，不要省略。</div>
+            </div>
+            <ul class="content-list">
+              <li>把 AI 给的新代码重新保存到 `index.html`。</li>
+              <li>刷新浏览器，看看页面有没有变。</li>
+              <li>再尝试让 AI 改一次颜色、布局或文案。</li>
+            </ul>
+          </article>
+
+          <article class="article-block article-block-wide" id="fix">
+            <p class="mini-label">第四步</p>
+            <h2>如果打不开，就把现象原样发给 AI</h2>
+            <p>新手第一次最容易卡在保存文件和复制代码上。不要慌，把你看到的现象说清楚，让 AI 带你排查。</p>
+            <div class="callout">
+              <p>可以直接复制下面这段话：</p>
+              <div class="prompt-box">我按你的代码保存了 index.html，但现在没有正常显示。
+
+当前情况是：
+- [写你看到的现象：空白页 / 乱码 / 只有文字没有样式 / 双击打不开]
+
+我做过的操作：
+- 我复制了你给的代码
+- 我保存成了 index.html
+- 我用浏览器打开了它
+
+请按小白能理解的方式，告诉我先检查哪 3 件事。</div>
+            </div>
+            <div class="check-grid">
+              <div class="check-item">
+                <h3>最常见原因</h3>
+                <p>代码没有复制完整、文件没有真的保存成 `.html`，或者打开的是旧文件。</p>
+              </div>
+              <div class="check-item">
+                <h3>最好避免的说法</h3>
+                <p>不要只说“打不开”。改成“我双击后看到空白页”或“我看到一堆代码文字”，AI 才更好判断。</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="article-block article-block-wide" id="next">
+            <p class="mini-label">做完之后</p>
+            <h2>这就是 AI Coding 的第一层魅力</h2>
+            <p>你刚刚做的事，其实已经是 AI Coding 的最小版本：用自然语言描述需求，让 AI 生成代码，再通过对话继续修改。</p>
+            <div class="steps-list">
+              <div class="step-item">
+                <span class="step-index">01</span>
+                <div>
+                  <h3>先去看“先搞明白”</h3>
+                  <p>理解 AI 为什么能帮你写代码，也理解它为什么不能完全替你负责。</p>
+                </div>
+              </div>
+              <div class="step-item">
+                <span class="step-index">02</span>
+                <div>
+                  <h3>再去看“把工具装好”</h3>
+                  <p>当你想做更大的项目时，再补浏览器、编辑器、终端、Node.js、Git 这些工具。</p>
+                </div>
+              </div>
+              <div class="step-item">
+                <span class="step-index">03</span>
+                <div>
+                  <h3>最后去做“完整做一遍”</h3>
+                  <p>把这次的单页 demo 升级成一个真正的小网页应用。</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+    <script src="../app.js"></script>
+  </body>
+</html>
